@@ -1,0 +1,6 @@
+"mujoco如何将两个建模文件合在一起打..."点击查看元宝的回答
+https://yb.tencent.com/s/vAGStRuxf4Fj
+
+高级方法：使用Python API（dm_control）进行动态组合
+
+若需动态调整模型结构（如随机生成场景、批量创建相同模型的不同实例），可使用Google DeepMind的dm_control库（基于MuJoCo的Python封装），通过其面向对象模型实现更灵活的合并。
